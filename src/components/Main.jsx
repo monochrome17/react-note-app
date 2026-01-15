@@ -26,7 +26,7 @@ const Main = ({ activeNote, onUpdateNote }) => {
         />
         <textarea
           id="content"
-          placeholder="ノート内容を記入"
+          placeholder="メモ内容を記入"
           value={activeNote.content}
           onChange={(e) => onEditNote("content", e.target.value)}
         ></textarea>

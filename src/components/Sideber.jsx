@@ -13,7 +13,7 @@ function Sideber({
   return (
     <div className="app-sigeber">
       <div className="app-sideber-header">
-        <h1>ノート</h1>
+        <h1>Memoアプリ</h1>
         <button onClick={onAddNote}>追加</button>
       </div>
       <div className="app-sideber-notes">
@@ -29,6 +29,7 @@ function Sideber({
             </div>
             <p>{note.content}</p>
             <small>
+              最終更新：
               {new Date(note.modDate).toLocaleDateString("ja-JP", {
                 hour: "2-digit",
                 minute: "2-digit",

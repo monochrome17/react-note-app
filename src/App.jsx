@@ -23,7 +23,7 @@ function App() {
     console.log("新しくノートが追加されました");
     const newNote = {
       id: uuid(),
-      title: "新しいノート",
+      title: "タイトルを記入",
       content: "",
       modDate: Date.now(),
     };
